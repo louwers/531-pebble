@@ -31,7 +31,6 @@ def build(ctx):
     binaries = []
 
     cached_env = ctx.env
-    # print(ctx.env.TARGET_PLATFORMS)
     target_platforms = ctx.env.TARGET_PLATFORMS
     for platform in target_platforms:
         ctx.env = ctx.all_envs[platform]
