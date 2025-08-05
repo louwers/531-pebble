@@ -1,0 +1,74 @@
+{
+  "name": "531",
+  "author": "Bart Louwers",
+  "version": "0.0.1",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {
+  },
+  "pebble": {
+    "displayName": "531",
+    "uuid": "9d03e6ef-27af-4d28-85f1-db96f27886fd",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "diorite"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [
+      "dummy"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "DEADLIFT_IMAGE",
+          "file": "deadlift.png",
+          "storageFormat": "pbi"
+        },
+        {
+          "type": "bitmap",
+          "name": "BENCHPRESS_IMAGE",
+          "file": "benchpress.png",
+          "storageFormat": "pbi"
+        },
+        {
+          "type": "bitmap",
+          "name": "PRESS_IMAGE",
+          "file": "press.png",
+          "storageFormat": "pbi"
+        },
+        {
+          "type": "bitmap",
+          "name": "SQUAT_IMAGE",
+          "file": "squat.png",
+          "storageFormat": "pbi"
+        },
+        {
+          "type": "bitmap",
+          "name": "ACTION_BAR_ICON_UP",
+          "file": "action_bar_icon_up.png",
+          "storageFormat": "pbi"
+        },
+        {
+          "type": "bitmap",
+          "name": "ACTION_BAR_ICON_DOWN",
+          "file": "action_bar_icon_down.png",
+          "storageFormat": "pbi"
+        },
+        {
+          "type": "bitmap",
+          "name": "ACTION_BAR_ICON_CHECK2",
+          "file": "action_bar_icon_check.png",
+          "storageFormat": "pbi"
+        }
+      ]
+    }
+  }
+}
